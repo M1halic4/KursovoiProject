@@ -1,2 +1,4 @@
 ﻿  KursovoiProject.c
+C:\Users\mihalich\source\KursovoiProject\KursovoiProject\KursovoiProject.c(170,31): warning C4098: writeArchive: функция типа "void", возвращающая значение
+C:\Users\mihalich\source\KursovoiProject\KursovoiProject\KursovoiProject.c(171,2): warning C4098: writeArchive: функция типа "void", возвращающая значение
   KursovoiProject.vcxproj -> C:\Users\mihalich\source\KursovoiProject\x64\Debug\KursovoiProject.exe

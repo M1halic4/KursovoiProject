@@ -4,7 +4,7 @@
 
 #define MAX_EVENTS 100
 #define MIN_RECORDS 30
-#define MAX_LENGTH 60
+#define MAX_LENGTH 128
 
 typedef struct {
 	int h, m, node, requests, errors;
@@ -166,6 +166,9 @@ void writeArchive(const char* travel, const Event* a, int length)
 	{
 		fprintf(f, "%02d:%02d %02d %d %d\n", a[i].h, a[i].m, a[i].node, a[i].requests, a[i].errors);
 	}
+	int error = ferror(f);
+	if (fclose(f) != 0 || error) return -1;
+	return length;
 	fclose(f);
 }
 
